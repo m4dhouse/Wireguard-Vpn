@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: wireguard\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-03-22 20:02+0100\n"
+"PO-Revision-Date: 2026-11-28 20:02+0100\n"
 "Last-Translator: Tommy007\n"
 "Language-Team: Tommy007 <xxxxxx@gmail.com>\n"
 "Language: de\n"
@@ -12,6 +12,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.5\n"
 "X-Poedit-SourceCharset: UTF-8\n"
+
+msgid "The private key is stored in the configured directory."
+msgstr "Der private Schlüssel wird im konfigurierten Verzeichnis gespeichert."
+
+msgid "WARNING: %s is not mounted!"
+msgstr "WARNUNG: %s ist nicht eingebunden!"
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr "Verzeichnis, in dem alle Dateien (.conf, keys, bypass, token, JSON) gespeichert und gelesen werden."
+
+msgid "Private key file"
+msgstr "Datei mit privatem Schlüssel"
 
 msgid " DNS servers"
 msgstr " DNS-Server"
@@ -142,9 +154,6 @@ msgstr "Wählen Sie einen Ton"
 
 msgid "Choose server and press ok"
 msgstr "Server auswählen und ok drücken"
-
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr "Wählen Sie das Verzeichnis für die Datei PrivateKey.key"
 
 msgid "Choose your VPN provider among:"
 msgstr "Wählen Sie Ihren VPN-Anbieter aus:"
@@ -298,9 +307,8 @@ msgstr "Download von speedtest.png fehlgeschlagen!"
 msgid "Downloaded file is not a valid ZIP archive."
 msgstr "Die heruntergeladene Datei ist kein gültiges ZIP-Archiv."
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
-msgstr ""
-"Bearbeiten Sie die Datei /etc/wg_token.key und fügen Sie Ihr Zugriffstoken ein."
+msgid "Edit the file located in %s and paste your access token."
+msgstr "Bearbeiten Sie die Datei %s und fügen Sie Ihr Zugriffstoken ein."
 
 msgid "Enable Kill switch"
 msgstr "Abschaltautomatik aktivieren"
@@ -640,9 +648,6 @@ msgstr "Privater Schlüssel existiert nicht"
 
 msgid "Private key saved successfully!"
 msgstr "Privater Schlüssel erfolgreich gespeichert!"
-
-msgid "Privatekey file directory"
-msgstr "Verzeichnis der privaten Schlüsseldatei"
 
 msgid "Protect your %s - By Madhouse"
 msgstr "Schütze deine %s - von Madhouse"

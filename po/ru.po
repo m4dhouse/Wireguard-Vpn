@@ -14,6 +14,18 @@ msgstr ""
 "X-Generator: Poedit 3.4.4\n"
 "X-Poedit-SourceCharset: iso-8859-5\n"
 
+msgid "The private key is stored in the configured directory."
+msgstr ""
+
+msgid "WARNING: %s is not mounted!"
+msgstr ""
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr ""
+
+msgid "Private key file"
+msgstr ""
+
 msgid "Enable web access"
 msgstr ""
 
@@ -365,8 +377,8 @@ msgstr "Ваш private key"
 msgid "has been imported successfully."
 msgstr "был успешно импортирован."
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
-msgstr "Отредактируйте файл, расположенный в /etc/wg_token.key и вставьте свой токен доступа."
+msgid "Edit the file located in %s and paste your access token."
+msgstr "Отредактируйте файл, расположенный в %s и вставьте свой токен доступа."
 
 msgid "Failed to retrieve Nordlynx Private Key."
 msgstr "Не удалось получить Private Key Nordlynx."
@@ -822,9 +834,6 @@ msgstr "Выберите вашего провайдера vpn"
 msgid "Choose your VPN provider among:"
 msgstr "Выберите поставщика VPN среди:"
 
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr "Выберите каталог для файла PrivateKey.key"
-
 msgid "Write your Private key"
 msgstr "Введите ваш Private key"
 
@@ -836,9 +845,6 @@ msgstr "или"
 
 msgid "Save the server list"
 msgstr "Сохранить список серверов"
-
-msgid "Privatekey file directory"
-msgstr "Каталог файлов Privatekey"
 
 msgid "Save the server list (will not download when starting the plugin)"
 msgstr "Сохранить список серверов (не будет загружен при запуске плагина)"

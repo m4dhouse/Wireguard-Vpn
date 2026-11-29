@@ -14,6 +14,18 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
+msgid "The private key is stored in the configured directory."
+msgstr ""
+
+msgid "WARNING: %s is not mounted!"
+msgstr ""
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr ""
+
+msgid "Privatekey file directory"
+msgstr ""
+
 msgid " DNS servers"
 msgstr " διακομιστές DNS"
 
@@ -176,9 +188,6 @@ msgstr "Επιλογή διακομιστή για δοκιμή DNS"
 msgid "Choose server and press ok"
 msgstr "Επιλέξτε έναν διακομιστή και πατήστε OK"
 
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr "Επιλέξτε τον κατάλογο για το αρχείο PrivateKey.key"
-
 msgid "Choose your VPN provider among:"
 msgstr "Επιλέξτε τον πάροχο VPN σας ανάμεσα σε:"
 
@@ -328,8 +337,8 @@ msgstr "Παράδειγμα"
 msgid "Error removing file: %s"
 msgstr "Σφάλμα κατά την αφαίρεση του αρχείου: %s"
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
-msgstr "Επεξεργαστείτε το αρχείο που βρίσκεται στο /etc/wg_token.key και επικολλήστε το token πρόσβασής σας."
+msgid "Edit the file located in %s and paste your access token."
+msgstr "Επεξεργαστείτε το αρχείο που βρίσκεται στο %s και επικολλήστε το token πρόσβασής σας."
 
 msgid "Enter your PIA username (pxxxxxxx format)."
 msgstr "Εισάγετε το όνομα χρήστη PIA (μορφή pxxxxxxx)."
@@ -649,9 +658,6 @@ msgstr "Το ιδιωτικό κλειδί αποθηκεύτηκε με επι�
 
 msgid "Private key"
 msgstr "Ιδιωτικό κλειδί"
-
-msgid "Privatekey file directory"
-msgstr "Κατάλογος αρχείου ιδιωτικού κλειδιού"
 
 msgid "Protect your %s - By Madhouse"
 msgstr "Προστασία του %s σας - Από τον Madhouse"

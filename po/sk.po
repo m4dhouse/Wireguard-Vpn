@@ -14,6 +14,18 @@ msgstr ""
 "X-Generator: Poedit 3.0.1\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
+msgid "The private key is stored in the configured directory."
+msgstr ""
+
+msgid "WARNING: %s is not mounted!"
+msgstr ""
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr ""
+
+msgid "Private key file"
+msgstr ""
+
 msgid " DNS servers"
 msgstr " DNS-Server"
 
@@ -147,9 +159,6 @@ msgstr "Vyberte zvuk"
 msgid "Choose server and press ok"
 msgstr "Vyberte server a stlačte OK"
 
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr "Vyberte adresár pre súbor PrivateKey.key"
-
 msgid "Choose your VPN provider among:"
 msgstr "Vyberte si svojho poskytovateľa VPN z:"
 
@@ -282,8 +291,8 @@ msgstr ""
 msgid "Download speedtest.png failed!"
 msgstr "Stiahnutie súboru speedtest.png zlyhalo!"
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
-msgstr "Upravte súbor nachádzajúci sa v /etc/wg_token.key a vložte svoj prístupový token."
+msgid "Edit the file located in %s and paste your access token."
+msgstr "Upravte súbor nachádzajúci sa v %s a vložte svoj prístupový token."
 
 msgid "Enable Kill switch"
 msgstr "Aktivuje automatické vypnutie"
@@ -559,9 +568,6 @@ msgstr "Private key neexistuje"
 
 msgid "Private key saved successfully!"
 msgstr "Private key bol úspešne uložený!"
-
-msgid "Privatekey file directory"
-msgstr "Adresár súborov Privatekey"
 
 msgid "Protect your %s - By Madhouse"
 msgstr "Chráňte svoj %s - od Madhouse"

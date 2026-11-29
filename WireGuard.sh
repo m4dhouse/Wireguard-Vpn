@@ -80,7 +80,6 @@ install_dependencies() {
   opkg install kernel-module-wireguard
   opkg install openresolv
   opkg install alsa-utils
-  opkg install iptables
   opkg install python3-pillow
   if [ $? -ne 0 ]; then
     echo "Failed to install dependencies."
@@ -115,7 +114,7 @@ case $ARCHITECTURE in
 esac
 
 DISTRO_FEED=$(awk '{ print $2 }' /etc/opkg/all-feed.conf | cut -d'-' -f1)
-SUPPORTED_DISTRO=("egami" "openatv" "openvix" "openbh" "openhdf" "pure2" "opendroid" "openspa")
+SUPPORTED_DISTRO=("egami" "openatv" "openvix" "openbh" "openhdf" "pure2" "opendroid" "openspa" "hdsatelit")
 
 if [[ " ${SUPPORTED_DISTRO[@]} " =~ " ${DISTRO_FEED} " ]]; then
   install_dependencies

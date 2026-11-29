@@ -14,6 +14,18 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
+msgid "The private key is stored in the configured directory."
+msgstr ""
+
+msgid "WARNING: %s is not mounted!"
+msgstr ""
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr ""
+
+msgid "Private key file"
+msgstr ""
+
 msgid " DNS servers"
 msgstr " DNS sunucuları"
 
@@ -176,9 +188,6 @@ msgstr "DNS testi için bir sunucu seçin"
 msgid "Choose server and press ok"
 msgstr "Sunucu seçip 'tamam'a basın"
 
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr "PrivateKey.key dosyası için dizini seçin"
-
 msgid "Choose your VPN provider among:"
 msgstr "VPN sağlayıcınızı şunlar arasından seçin:"
 
@@ -312,8 +321,8 @@ msgstr "Örnek"
 msgid "Error removing file: %s"
 msgstr "Dosya kaldırılırken hata: %s"
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
-msgstr "/etc/wg_token.key dosyasını düzenleyin ve erişim anahtarınızı yapıştırın."
+msgid "Edit the file located in %s and paste your access token."
+msgstr "%s dosyasını düzenleyin ve erişim anahtarınızı yapıştırın."
 
 msgid "Enter your account number!"
 msgstr "Hesap numaranızı girin!"
@@ -587,9 +596,6 @@ msgstr "Özel anahtar başarıyla kaydedildi!"
 
 msgid "Private key"
 msgstr "Özel anahtar"
-
-msgid "Privatekey file directory"
-msgstr "Özel anahtar dosya dizini"
 
 msgid "Protect your %s - By Madhouse"
 msgstr "%s'nizi koruyun - Geliştiren: Madhouse"

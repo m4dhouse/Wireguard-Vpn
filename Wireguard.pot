@@ -176,9 +176,6 @@ msgstr ""
 msgid "Choose server and press ok"
 msgstr ""
 
-msgid "Choose the directory for the PrivateKey.key file"
-msgstr ""
-
 msgid "Choose your VPN provider among:"
 msgstr ""
 
@@ -251,6 +248,9 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr ""
+
 msgid "Disable ipv6"
 msgstr ""
 
@@ -320,7 +320,7 @@ msgstr ""
 msgid "Error removing file: %s"
 msgstr ""
 
-msgid "Edit the file located in /etc/wg_token.key and paste your access token."
+msgid "Edit the file located in %s and paste your access token."
 msgstr ""
 
 msgid "Enter your PIA username (pxxxxxxx format)."
@@ -632,7 +632,7 @@ msgstr ""
 msgid "Private key"
 msgstr ""
 
-msgid "Privatekey file directory"
+msgid "Private key file"
 msgstr ""
 
 msgid "Protect your %s - By Madhouse"
@@ -836,6 +836,9 @@ msgstr ""
 msgid "There is not enough space on disk %s!"
 msgstr ""
 
+msgid "The private key is stored in the configured directory."
+msgstr ""
+
 msgid "The file %s %s"
 msgstr ""
 
@@ -945,6 +948,9 @@ msgid "Write the port number"
 msgstr ""
 
 msgid "White"
+msgstr ""
+
+msgid "WARNING: %s is not mounted!"
 msgstr ""
 
 msgid "Warning time on screen"

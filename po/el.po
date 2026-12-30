@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: wireguard\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2022-11-19 16:48+0000\n"
-"PO-Revision-Date: 2026-03-23 00:03+0200\n"
+"PO-Revision-Date: 2026-11-29 19:46+0200\n"
 "Last-Translator: \n"
 "Language-Team: giorbak\n"
 "Language: el\n"
@@ -11,20 +11,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-
-msgid "The private key is stored in the configured directory."
-msgstr ""
-
-msgid "WARNING: %s is not mounted!"
-msgstr ""
-
-msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
-msgstr ""
-
-msgid "Privatekey file directory"
-msgstr ""
 
 msgid " DNS servers"
 msgstr " διακομιστές DNS"
@@ -218,11 +206,11 @@ msgstr "Η σύνδεση δεν είναι διαθέσιμη!"
 msgid "Copy/paste your Private Key and then press the Blue button"
 msgstr "Αντιγράψτε/επικολλήστε το ιδιωτικό σας κλειδί και πατήστε το μπλε κουμπί"
 
-msgid "Create a backup"
-msgstr "Δημιουργία αντιγράφου ασφαλείας"
+msgid "Create a backup script"
+msgstr "Δημιουργία script αντιγράφου ασφαλείας"
 
-msgid "Create a backup of your configurations to be able to restore it in a new image. The backup (wireguard_backup.sh shell) will be saved in:"
-msgstr "Δημιουργήστε ένα αντίγραφο ασφαλείας των ρυθμίσεών σας για να μπορείτε να τις επαναφέρετε σε ένα νέο image. Το αντίγραφο ασφαλείας (wireguard_backup.sh shell) θα αποθηκευτεί στο:"
+msgid "Create a backup of your configurations to be able to restore it in a new image. The backup (wireguard_backup.sh script) will be saved in:"
+msgstr "Δημιουργήστε ένα αντίγραφο ασφαλείας των ρυθμίσεών σας, ώστε να μπορείτε να τις επαναφέρετε σε ένα νέο image. Το αντίγραφο ασφαλείας (το script wireguard_backup.sh) θα αποθηκευτεί στο:"
 
 msgid "Create your access token via the NordVpn website."
 msgstr "Δημιουργήστε το token πρόσβασής σας μέσω του ιστότοπου NordVpn."
@@ -259,6 +247,9 @@ msgstr "Προεπιλογή: 10"
 
 msgid "Default"
 msgstr "Προεπιλογή"
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr "Κατάλογος στον οποίο θα αποθηκεύονται και από τον οποίο θα διαβάζονται όλα τα αρχεία (.conf, κλειδιά, bypass, token, JSON)."
 
 msgid "Disable ipv6"
 msgstr "Απενεργοποίηση ipv6"
@@ -659,6 +650,9 @@ msgstr "Το ιδιωτικό κλειδί αποθηκεύτηκε με επι�
 msgid "Private key"
 msgstr "Ιδιωτικό κλειδί"
 
+msgid "Private key file"
+msgstr "Αρχείο ιδιωτικού κλειδιού"
+
 msgid "Protect your %s - By Madhouse"
 msgstr "Προστασία του %s σας - Από τον Madhouse"
 
@@ -684,7 +678,7 @@ msgid "Remember to restart the GUI"
 msgstr "Θυμηθείτε να κάνετε επανεκκίνηση το GUI"
 
 msgid "Restart enigma2 to apply the update."
-msgstr "Κάντε επανεκκίνηση του enigma2 για να εφαρμόσετε την ενημέρωση."
+msgstr "Θα γίνει επανεκκίνηση του enigma2 για να εφαρμοστεί η ενημέρωση."
 
 msgid "Repeat test"
 msgstr "Επανάληψη δοκιμής"
@@ -860,6 +854,9 @@ msgstr "MTU"
 msgid "There is not enough space on disk %s!"
 msgstr "Δεν υπάρχει αρκετός χώρος στο δίσκο %s!"
 
+msgid "The private key is stored in the configured directory."
+msgstr "Το ιδιωτικό κλειδί αποθηκεύεται στον καθορισμένο κατάλογο."
+
 msgid "The file %s %s"
 msgstr "Το αρχείο %s %s"
 
@@ -974,6 +971,9 @@ msgstr "Γράψτε τον αριθμό θύρας"
 
 msgid "White"
 msgstr "Λευκό"
+
+msgid "WARNING: %s is not mounted!"
+msgstr "ΠΡΟΕΙΔΟΠΟΙΗΣΗ: Το %s δεν είναι προσαρτημένο!"
 
 msgid "Warning time on screen"
 msgstr "Χρόνος προειδοποίησης στην οθόνη"

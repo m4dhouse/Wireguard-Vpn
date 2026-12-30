@@ -1,0 +1,1065 @@
+# Arabic translation for Wireguard VPN plugin.
+# Copyright (C) 2026
+# This file is distributed under the same license as the Wireguard package.
+# Mohamed Elsafty <angel_heart150@yahoo.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: wireguard\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2022-11-19 16:48+0000\n"
+"PO-Revision-Date: 2026-12-03 00:42+0200\n"
+"Last-Translator: Mohamed Elsafty <angel_heart150@yahoo.com>\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid " DNS servers"
+msgstr " خوادم DNS"
+
+msgid "'All servers'"
+msgstr "'كل السيرفرات'"
+
+msgid "'Recommended servers'"
+msgstr "'السيرفرات الموصى بها'"
+
+msgid "'Server with static ip'"
+msgstr "'سيرفر بعنوان IP ثابت'"
+
+msgid "'Servers by country'"
+msgstr "'السيرفرات حسب الدولة'"
+
+msgid "'Servers MultiHop'"
+msgstr "'سيرفرات MultiHop'"
+
+msgid "(Experimental)"
+msgstr "(تجريبي)"
+
+msgid "(* Requires restart Gui)"
+msgstr "(* يتطلب إعادة تشغيل الواجهة الرسومية)"
+
+msgid "* File located in /etc/WgConfig or /media/hdd/WgConfig or /media/usb/WgConfig"
+msgstr "* الملف موجود في /etc/WgConfig أو /media/hdd/WgConfig أو /media/usb/WgConfig"
+
+msgid "%s) Bypass host or ip"
+msgstr "%s) تجاوز المضيف أو عنوان IP"
+
+msgid "AUTO START"
+msgstr "بدء تلقائي"
+
+msgid "ago"
+msgstr "منذ"
+
+msgid "Access via Token"
+msgstr "الوصول عبر الرمز (Token)"
+
+msgid "Are you sure you want to delete the file: %s?"
+msgstr "هل أنت متأكد من حذف الملف: %s؟"
+
+msgid "Add bypasses"
+msgstr "إضافة استثناءات"
+
+msgid "Add host/ip number to bypass WireGuard."
+msgstr "أضف اسم المضيف/عنوان IP لتجاوز WireGuard."
+
+msgid "All servers"
+msgstr "كل السيرفرات"
+
+msgid "BACKUP"
+msgstr "نسخ احتياطي"
+
+msgid "BYPASS"
+msgstr "تجاوز"
+
+msgid "Bypass a specific port"
+msgstr "تجاوز منفذ معين"
+
+msgid "Bandwidth"
+msgstr "عرض النطاق الترددي"
+
+msgid "Bypass Wireguard"
+msgstr "تجاوز WireGuard"
+
+msgid "Bypass Subnet"
+msgstr "تجاوز الشبكة الفرعية"
+
+msgid "Button"
+msgstr "زر"
+
+msgid "Server %s %s"
+msgstr "السيرفر %s %s"
+
+msgid "Server copy"
+msgstr "نسخ السيرفر"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Search by country"
+msgstr "البحث حسب الدولة"
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "SKIN AND COLORS ITEMS"
+msgstr "عناصر السكين والألوان"
+
+msgid "SKIN, COLORS AND SOUNDS"
+msgstr "السكين والألوان والأصوات"
+
+msgid "SUBNET"
+msgstr "الشبكة الفرعية"
+
+msgid "Subnet (IP/CIDR)"
+msgstr "الشبكة الفرعية (IP/CIDR)"
+
+msgid "Configure your provider first and then you can copy the chosen server."
+msgstr "قم بضبط مزود الخدمة أولاً، ثم يمكنك نسخ السيرفر المحدد."
+
+msgid "copied successfully!"
+msgstr "تم النسخ بنجاح!"
+
+msgid "Cloudflare registration failed!"
+msgstr "فشل التسجيل في Cloudflare!"
+
+msgid "Color of entries"
+msgstr "لون المدخلات"
+
+msgid "Color of sub entries"
+msgstr "لون المدخلات الفرعية"
+
+msgid "Click"
+msgstr "انقر"
+
+msgid "Choose a sound"
+msgstr "اختر صوتاً"
+
+msgid "CHOICE OF PROVIDER"
+msgstr "اختيار مزود الخدمة"
+
+msgid "Check Dns Leak"
+msgstr "فحص تسرب DNS"
+
+msgid "Check internet connection"
+msgstr "فحص اتصال الإنترنت"
+
+msgid "Check that WireGuard is installed in your image."
+msgstr "تأكد من تثبيت WireGuard في صورة النظام."
+
+msgid "Check the length of the private key"
+msgstr "تحقق من طول المفتاح الخاص"
+
+msgid "Check vpn disabled"
+msgstr "تحقق من إيقاف VPN"
+
+msgid "Check vpn enabled"
+msgstr "تحقق من تفعيل VPN"
+
+msgid "Check your internet connection"
+msgstr "تحقق من اتصالك بالإنترنت"
+
+msgid "Checking Wireguard module"
+msgstr "جارٍ التحقق من وحدة WireGuard"
+
+msgid "Choose a DNS for testing your internet connection."
+msgstr "اختر خادم DNS لاختبار اتصالك بالإنترنت."
+
+msgid "Choose a DNS server."
+msgstr "اختر خادم DNS."
+
+msgid "Choose a DNS test server from bash.ws or dnsleaktest.com"
+msgstr "اختر خادم DNS للاختبار من bash.ws أو dnsleaktest.com"
+
+msgid "Choose a server for DNS testing"
+msgstr "اختر سيرفراً لاختبار DNS"
+
+msgid "Choose server and press ok"
+msgstr "اختر السيرفر واضغط موافق"
+
+msgid "Choose your VPN provider among:"
+msgstr "اختر مزود VPN من:"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Conclusion: "
+msgstr "النتيجة: "
+
+msgid "Connected by: %s"
+msgstr "متصل عبر: %s"
+
+msgid "CONNECTED"
+msgstr "متصل"
+
+msgid "Connection Established"
+msgstr "تم تأسيس الاتصال"
+
+msgid "Connection in progress..."
+msgstr "جارٍ تأسيس الاتصال..."
+
+msgid "Connection to server failed!"
+msgstr "فشل الاتصال بالسيرفر!"
+
+msgid "Connection Unavailable!"
+msgstr "الاتصال غير متاح!"
+
+msgid "Copy/paste your Private Key and then press the Blue button"
+msgstr "انسخ/الصق مفتاحك الخاص ثم اضغط الزر الأزرق"
+
+msgid "Create a backup script"
+msgstr "إنشاء سكربت نسخ احتياطي"
+
+msgid "Create a backup of your configurations to be able to restore it in a new image. The backup (wireguard_backup.sh script) will be saved in:"
+msgstr "أنشئ نسخة احتياطية من إعداداتك لتتمكن من استعادتها في صورة جديدة. سيتم حفظ النسخة الاحتياطية (سكربت wireguard_backup.sh) في:"
+
+msgid "Create your access token via the NordVpn website."
+msgstr "أنشئ رمز الوصول الخاص بك عبر موقع NordVPN."
+
+msgid "Delete files"
+msgstr "حذف الملفات"
+
+msgid "Disabled"
+msgstr "معطل"
+
+msgid "DNS LEAK TEST"
+msgstr "اختبار تسرب DNS"
+
+msgid "Days"
+msgstr "أيام"
+
+msgid "days"
+msgstr "أيام"
+
+msgid "day"
+msgstr "يوم"
+
+msgid "Data saved correctly!"
+msgstr "تم حفظ البيانات بشكل صحيح!"
+
+msgid "Default is set to 16384 maximum servers to display"
+msgstr "الإعداد الافتراضي هو 16384 كحد أقصى لعدد السيرفرات المعروضة"
+
+msgid "Default is set to 500 maximum servers to display"
+msgstr "الإعداد الافتراضي هو 500 كحد أقصى لعدد السيرفرات المعروضة"
+
+msgid "Default: 10"
+msgstr "الافتراضي: 10"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Directory where all files (.conf, keys, bypass, token, JSON) will be saved and read."
+msgstr "المجلد الذي سيتم فيه حفظ وقراءة جميع الملفات (.conf، المفاتيح، الاستثناءات، الرمز، JSON)."
+
+msgid "Disable ipv6"
+msgstr "تعطيل IPv6"
+
+msgid "Disconnect"
+msgstr "قطع الاتصال"
+
+msgid "DNS IS NOT LEAKING."
+msgstr "لا يوجد تسرب في DNS."
+
+msgid "DNS leak test"
+msgstr "اختبار تسرب DNS"
+
+msgid "DNS MAY BE LEAKING."
+msgstr "قد يكون هناك تسرب في DNS."
+
+msgid "DNS server settings"
+msgstr "إعدادات خادم DNS"
+
+msgid "DNS servers allow resolution of DNS host names to IP addresses."
+msgstr "تسمح خوادم DNS بحل أسماء المضيفين إلى عناوين IP."
+
+msgid "Do you want to import the backup file?"
+msgstr "هل تريد استيراد ملف النسخ الاحتياطي؟"
+
+msgid "Do you want to view the latest Changelog?"
+msgstr "هل تريد عرض أحدث سجل للتغييرات؟"
+
+msgid "Do you want to generate your Mullvad account data?"
+msgstr "هل تريد إنشاء بيانات حساب Mullvad؟"
+
+msgid "Do you want to restart the GUI?"
+msgstr "هل تريد إعادة تشغيل الواجهة الرسومية؟"
+
+msgid "Do you want to restart the network interface?"
+msgstr "هل تريد إعادة تشغيل واجهة الشبكة؟"
+
+msgid "Do you want to upgrade to the new %s version?"
+msgstr "هل تريد الترقية إلى الإصدار الجديد %s؟"
+
+msgid "Double VPN, highest level of safety and security, tracking the real IP address is mathematically impossible."
+msgstr "VPN مزدوج، أعلى مستوى من الأمان والحماية، وتتبع عنوان IP الحقيقي مستحيل رياضياً."
+
+msgid "Download speedtest.png failed!"
+msgstr "فشل تحميل speedtest.png!"
+
+msgid "Download Proton Vpn (Free)"
+msgstr "تحميل Proton VPN (مجاني)"
+
+msgid "Download Proton VPN's free servers."
+msgstr "تحميل سيرفرات Proton VPN المجانية."
+
+msgid ""
+"Download error:\n"
+"%s"
+msgstr ""
+"خطأ في التنزيل:\n"
+"%s"
+
+msgid "Downloaded file is not a valid ZIP archive."
+msgstr "الملف الذي تم تنزيله ليس أرشيف ZIP صالحاً."
+
+msgid "Enable web access"
+msgstr "تمكين الوصول عبر الويب"
+
+msgid ""
+"exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"موجود.\n"
+"هل تريد استبداله؟"
+
+msgid "Example"
+msgstr "مثال"
+
+msgid "Error removing file: %s"
+msgstr "خطأ في حذف الملف: %s"
+
+msgid "Edit the file located in %s and paste your access token."
+msgstr "عدّل الملف الموجود في %s والصق رمز الوصول الخاص بك."
+
+msgid "Enter your PIA username (pxxxxxxx format)."
+msgstr "أدخل اسم مستخدم PIA لديك (بصيغة pxxxxxxx)."
+
+msgid "Enter your PIA password."
+msgstr "أدخل كلمة مرور PIA لديك."
+
+msgid "Enter your PIA username and password!"
+msgstr "أدخل اسم المستخدم وكلمة المرور الخاصة بـ PIA!"
+
+msgid "Enter your PIA username"
+msgstr "أدخل اسم مستخدم PIA"
+
+msgid "Enter your PIA password"
+msgstr "أدخل كلمة مرور PIA"
+
+msgid "Enter your account number!"
+msgstr "أدخل رقم حسابك!"
+
+msgid "Enable hanshake control"
+msgstr "تمكين التحقق من المصافحة"
+
+msgid "Enable Kill switch"
+msgstr "تمكين مفتاح الإيقاف (Kill switch)"
+
+msgid "Enable vpn control"
+msgstr "تمكين التحكم بـ VPN"
+
+msgid "Enable Wireguard Vpn screen control."
+msgstr "تمكين التحكم بشاشة WireGuard VPN."
+
+msgid "Enabling it allows you to perform an internet check when your %s starts"
+msgstr "تمكينه يسمح لك بإجراء فحص للإنترنت عند بدء تشغيل %s"
+
+msgid "Enter your Private Key"
+msgstr "أدخل مفتاحك الخاص"
+
+msgid "Example: 232.34.87.22"
+msgstr "مثال: 232.34.87.22"
+
+msgid "Error creating backup file: Out of disk space %s."
+msgstr "خطأ في إنشاء ملف النسخ الاحتياطي: مساحة القرص غير كافية %s."
+
+msgid "Example: wireguard.no-ip.biz"
+msgstr "مثال: wireguard.no-ip.biz"
+
+msgid "Example:"
+msgstr "مثال:"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid ""
+"File system error:\n"
+"%s"
+msgstr ""
+"خطأ في نظام الملفات:\n"
+"%s"
+
+msgid "File not found: %s"
+msgstr "الملف غير موجود: %s"
+
+msgid "File deleted successfully: %s"
+msgstr "تم حذف الملف بنجاح: %s"
+
+msgid "File %s not created!"
+msgstr "لم يتم إنشاء الملف %s!"
+
+msgid "File %s created successfully!"
+msgstr "تم إنشاء الملف %s بنجاح!"
+
+msgid "Failed to retrieve Nordlynx Private Key."
+msgstr "فشل استرجاع المفتاح الخاص Nordlynx."
+
+msgid "Finished restarting your network"
+msgstr "اكتملت إعادة تشغيل الشبكة"
+
+msgid "Gateway (IP)"
+msgstr "البوابة (IP)"
+
+msgid "Generate the private key"
+msgstr "إنشاء المفتاح الخاص"
+
+msgid "Generate CloudFlare (Free)"
+msgstr "إنشاء CloudFlare (مجاني)"
+
+msgid "Generate a CloudFlare (Free) configuration, you will find it in the server list."
+msgstr "إنشاء إعداد CloudFlare (مجاني)، ستجده في قائمة السيرفرات."
+
+msgid "Green"
+msgstr "أخضر"
+
+msgid "Grey"
+msgstr "رمادي"
+
+msgid "has been imported successfully."
+msgstr "تم استيراده بنجاح."
+
+msgid "HOST/IP"
+msgstr "المضيف/IP"
+
+msgid "is too large, fragmentation needed."
+msgstr "كبير جداً، يلزم التجزئة."
+
+msgid "is valid."
+msgstr "صالح."
+
+msgid "Interface"
+msgstr "الواجهة"
+
+msgid "I import the backup"
+msgstr "أنا أستورد النسخة الاحتياطية"
+
+msgid "I check Internet speedtest, be patient..."
+msgstr "أجري اختبار سرعة الإنترنت، يرجى الانتظار..."
+
+msgid "I check the available servers"
+msgstr "أتحقق من السيرفرات المتاحة"
+
+msgid "I check the files"
+msgstr "أتحقق من الملفات"
+
+msgid "I run the DNS Leak test"
+msgstr "أجري اختبار تسرب DNS"
+
+msgid "If your provider is Mullvad or NordVpn, press the Settings button and to configure it."
+msgstr "إذا كان مزودك هو Mullvad أو NordVPN، اضغط زر الإعدادات لضبطه."
+
+msgid "If enabled, check the handshake on the server every 10 minutes. If the server is down, it will try to establish a new handshake."
+msgstr "إذا تم تمكينه، يتم التحقق من المصافحة مع السيرفر كل 10 دقائق. وإذا كان السيرفر معطلاً، سيحاول إنشاء مصافحة جديدة."
+
+msgid "If enabled, it will show a warning on the screen."
+msgstr "إذا تم تمكينه، سيعرض تحذيراً على الشاشة."
+
+msgid "If the connection drops and you would like to restore it, disable the Kill switch, then Save."
+msgstr "إذا انقطع الاتصال وأردت استعادته، عطّل مفتاح الإيقاف ثم احفظ."
+
+msgid "If the problem persists, check your account."
+msgstr "إذا استمرت المشكلة، تحقق من حسابك."
+
+msgid "If your VPN connection drops, a kill switch cuts off your internet connection."
+msgstr "إذا انقطع اتصال VPN، يقوم مفتاح الإيقاف بقطع اتصالك بالإنترنت."
+
+msgid "Install update..."
+msgstr "تثبيت التحديث..."
+
+msgid "Installed version: %s"
+msgstr "الإصدار المثبت: %s"
+
+msgid "Internet check during restart (in Seconds), if the result is negative the VPN tunnel is not established."
+msgstr "فحص الإنترنت أثناء إعادة التشغيل (بالثوانٍ)، إذا كانت النتيجة سلبية فلن يتم تأسيس نفق VPN."
+
+msgid "Internet check while restarting"
+msgstr "فحص الإنترنت أثناء إعادة التشغيل"
+
+msgid "Invalid IP, please write a valid IP"
+msgstr "عنوان IP غير صالح، يرجى كتابة عنوان IP صالح"
+
+msgid "IP"
+msgstr "IP"
+
+msgid "IPv6 connections might compromise security."
+msgstr "قد تؤثر اتصالات IPv6 على الأمان."
+
+msgid "it will take longer to process the servers, you will have the complete list of servers."
+msgstr "سيستغرق معالجة السيرفرات وقتاً أطول، وستحصل على القائمة الكاملة للسيرفرات."
+
+msgid "KILL SWITCH"
+msgstr "مفتاح الإيقاف"
+
+msgid "Keyboard"
+msgstr "لوحة المفاتيح"
+
+msgid "Kill switch enabled"
+msgstr "مفتاح الإيقاف مفعّل"
+
+msgid "Link to the %s server"
+msgstr "رابط إلى سيرفر %s"
+
+msgid "List of servers where they will always have the same ip addresses."
+msgstr "قائمة السيرفرات التي سيكون لها دائماً عناوين IP نفسها."
+
+msgid "Load Private Key"
+msgstr "تحميل المفتاح الخاص"
+
+msgid "Load the access token with the BLUE button."
+msgstr "حمّل رمز الوصول باستخدام الزر الأزرق."
+
+msgid "Load token access"
+msgstr "تحميل رمز الوصول"
+
+msgid "Mullvad configuration successfully created!"
+msgstr "تم إنشاء إعداد Mullvad بنجاح!"
+
+msgid "Mullvad account does not exist!"
+msgstr "حساب Mullvad غير موجود!"
+
+msgid "No file selected!"
+msgstr "لم يتم اختيار أي ملف!"
+
+msgid "No results found for '%s'. Try again?"
+msgstr "لم يتم العثور على نتائج لـ '%s'. هل تريد المحاولة مرة أخرى؟"
+
+msgid "NETWORK AND INTERNET"
+msgstr "الشبكة والإنترنت"
+
+msgid "NO VPN CONNECTION STARTED!"
+msgstr "لم يتم بدء أي اتصال VPN!"
+
+msgid "No DNS servers found"
+msgstr "لم يتم العثور على خوادم DNS"
+
+msgid "No files found!"
+msgstr "لم يتم العثور على ملفات!"
+
+msgid "NOT CONNECTED"
+msgstr "غير متصل"
+
+msgid "Ocher Yellow"
+msgstr "أصفر مغري"
+
+msgid "Orange"
+msgstr "برتقالي"
+
+msgid "ON-SCREEN ALERTS"
+msgstr "التنبيهات على الشاشة"
+
+msgid "or edit the file located in"
+msgstr "أو عدّل الملف الموجود في"
+
+msgid "or"
+msgstr "أو"
+
+msgid "(Press OK to perform a test)"
+msgstr "(اضغط موافق لإجراء الاختبار)"
+
+msgid "PIA: server metadata not found for region %s"
+msgstr "PIA: لم يتم العثور على بيانات السيرفر للمنطقة %s"
+
+msgid "PIA: authentication failed. Check username and password."
+msgstr "PIA: فشل المصادقة. تحقق من اسم المستخدم وكلمة المرور."
+
+msgid "PIA: key registration failed."
+msgstr "PIA: فشل تسجيل المفتاح."
+
+msgid "Pia Username"
+msgstr "اسم مستخدم PIA"
+
+msgid "Pia Password"
+msgstr "كلمة مرور PIA"
+
+msgid "PORT"
+msgstr "المنفذ"
+
+msgid "Port number"
+msgstr "رقم المنفذ"
+
+msgid ""
+"ProtonVPN download completed!\n"
+"%d config files copied to:\n"
+"%s"
+msgstr ""
+"اكتمل تحميل ProtonVPN!\n"
+"تم نسخ %d ملف إعداد إلى:\n"
+"%s"
+
+msgid "Press Ok"
+msgstr "اضغط موافق"
+
+msgid "Ping servers"
+msgstr "اختبار بينغ للسيرفرات"
+
+msgid "PERSONAL FILES"
+msgstr "الملفات الشخصية"
+
+msgid "PERFECT! "
+msgstr "ممتاز! "
+
+msgid "Page: %s%s%s"
+msgstr "الصفحة: %s%s%s"
+
+msgid "Page"
+msgstr "صفحة"
+
+msgid "Play sound"
+msgstr "تشغيل الصوت"
+
+msgid "Play sound in enigma2"
+msgstr "تشغيل الصوت في Enigma2"
+
+msgid "Play sound in enigma2 after exiting plugin"
+msgstr "تشغيل الصوت في Enigma2 بعد الخروج من البلجن"
+
+msgid "Please be patient!"
+msgstr "يرجى الانتظار!"
+
+msgid "Please enter your Private Key by pressing the Green button"
+msgstr "يرجى إدخال مفتاحك الخاص بالضغط على الزر الأخضر"
+
+msgid "Please mount the device as"
+msgstr "يرجى تحميل الجهاز كـ"
+
+msgid "Please wait for the network adapter to restart"
+msgstr "يرجى الانتظار حتى تعاد تشغيل واجهة الشبكة"
+
+msgid "Please wait while your network is restarting..."
+msgstr "يرجى الانتظار أثناء إعادة تشغيل الشبكة..."
+
+msgid "Press MENU to update"
+msgstr "اضغط MENU للتحديث"
+
+msgid "Private key does not exist"
+msgstr "المفتاح الخاص غير موجود"
+
+msgid "Private key saved successfully!"
+msgstr "تم حفظ المفتاح الخاص بنجاح!"
+
+msgid "Private key"
+msgstr "المفتاح الخاص"
+
+msgid "Private key file"
+msgstr "ملف المفتاح الخاص"
+
+msgid "Protect your %s - By Madhouse"
+msgstr "احمِ %s الخاص بك - بواسطة Madhouse"
+
+msgid "Put the files in %s"
+msgstr "ضع الملفات في %s"
+
+msgid "Quick connection"
+msgstr "اتصال سريع"
+
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+msgid "Reboot Network Adapter"
+msgstr "إعادة تشغيل واجهة الشبكة"
+
+msgid "Recommended servers"
+msgstr "السيرفرات الموصى بها"
+
+msgid "Remember to insert only files with the .conf extension"
+msgstr "تذكّر إدراج الملفات ذات الامتداد .conf فقط"
+
+msgid "Remember to restart the GUI"
+msgstr "تذكّر إعادة تشغيل الواجهة الرسومية"
+
+msgid "Restart enigma2 to apply the update."
+msgstr "أعد تشغيل Enigma2 لتطبيق التحديث."
+
+msgid "Repeat test"
+msgstr "إعادة الاختبار"
+
+msgid "Restart Network"
+msgstr "إعادة تشغيل الشبكة"
+
+msgid "Result successfully saved in /tmp/speedtest.png"
+msgstr "تم حفظ النتيجة بنجاح في /tmp/speedtest.png"
+
+msgid "Set a port for web access."
+msgstr "حدد منفذاً للوصول عبر الويب."
+
+msgid "Selected"
+msgstr "محدد"
+
+msgid "Select different ping options to show them in the list."
+msgstr "اختر خيارات بينغ مختلفة لعرضها في القائمة."
+
+msgid "Sand"
+msgstr "رملي"
+
+msgid "STOP AND RESUME SERVICE"
+msgstr "إيقاف واستئناف الخدمة"
+
+msgid "SHOW IN MAIN MENU"
+msgstr "إظهار في القائمة الرئيسية"
+
+msgid "SHOW UPDATE MESSAGE"
+msgstr "إظهار رسالة التحديث"
+
+msgid "Save results"
+msgstr "حفظ النتائج"
+
+msgid "Save the server list (will not download when starting the plugin)"
+msgstr "حفظ قائمة السيرفرات (لن يتم تنزيلها عند بدء البلجن)"
+
+msgid "Save the server list"
+msgstr "حفظ قائمة السيرفرات"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Select a server and press the OK button"
+msgstr "اختر سيرفراً واضغط زر موافق"
+
+msgid "Select the skin"
+msgstr "اختر السكين"
+
+msgid "Select your favorite skin."
+msgstr "اختر السكين المفضل لديك."
+
+msgid "Select the country"
+msgstr "اختر الدولة"
+
+msgid "Select the file directory"
+msgstr "اختر مجلد الملفات"
+
+msgid "Select the type of access"
+msgstr "اختر نوع الوصول"
+
+msgid "Select the type of server list"
+msgstr "اختر نوع قائمة السيرفرات"
+
+msgid "Select your personal files and remember to place them in the right directory"
+msgstr "اختر ملفاتك الشخصية وتذكّر وضعها في المجلد الصحيح"
+
+msgid "Select your vpn provider"
+msgstr "اختر مزود VPN لديك"
+
+msgid "Select the color of the sub entries."
+msgstr "اختر لون المدخلات الفرعية."
+
+msgid "Select the color of the entries."
+msgstr "اختر لون المدخلات."
+
+msgid "Server %s is Down!"
+msgstr "السيرفر %s معطل!"
+
+msgid "Server list order"
+msgstr "ترتيب قائمة السيرفرات"
+
+msgid "Server list"
+msgstr "قائمة السيرفرات"
+
+msgid "Server with static ip"
+msgstr "سيرفر بعنوان IP ثابت"
+
+msgid "Set a limit of servers to view"
+msgstr "حدد حداً لعدد السيرفرات المعروضة"
+
+msgid "Set the MTU"
+msgstr "ضبط MTU"
+
+msgid "Set the time (minutes) for Wireguard Vpn control"
+msgstr "ضبط الوقت (بالدقائق) للتحكم بـ WireGuard VPN"
+
+msgid "Set the timeout"
+msgstr "ضبط المهلة"
+
+msgid "Set up a DNS for Wireguard connection."
+msgstr "إعداد DNS لاتصال WireGuard."
+
+msgid "Set up a DNS"
+msgstr "إعداد DNS"
+
+msgid "Set up internet control"
+msgstr "إعداد التحكم بالإنترنت"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Show update message"
+msgstr "إظهار رسالة التحديث"
+
+msgid "Show a message if there is an update."
+msgstr "إظهار رسالة في حال وجود تحديث."
+
+msgid "Show a warning on the screen"
+msgstr "إظهار تحذير على الشاشة"
+
+msgid "Show results"
+msgstr "إظهار النتائج"
+
+msgid "Show the warning on the screen"
+msgstr "إظهار التحذير على الشاشة"
+
+msgid "Show warning on screen"
+msgstr "إظهار تحذير على الشاشة"
+
+msgid "Show Wireguard in the main menu"
+msgstr "إظهار WireGuard في القائمة الرئيسية"
+
+msgid "Show Wireguard Vpn in main menu"
+msgstr "إظهار WireGuard VPN في القائمة الرئيسية"
+
+msgid "Shows the warning duration (seconds) on the screen"
+msgstr "يعرض مدة التحذير (بالثوانٍ) على الشاشة"
+
+msgid "Sort by load (ascending)"
+msgstr "الترتيب حسب الحمل (تصاعدي)"
+
+msgid "Sort by server (alphabetically)"
+msgstr "الترتيب حسب السيرفر (أبجدياً)"
+
+msgid "Sort by bandwidth (ascending)"
+msgstr "الترتيب حسب النطاق الترددي (تصاعدي)"
+
+msgid "Sort the list alphabetically or by ascending load"
+msgstr "ترتيب القائمة أبجدياً أو حسب الحمل تصاعدياً"
+
+msgid "Sort the list alphabetically or by ascending bandwidth"
+msgstr "ترتيب القائمة أبجدياً أو حسب النطاق الترددي تصاعدياً"
+
+msgid "Start Wireguard at boot"
+msgstr "تشغيل WireGuard عند الإقلاع"
+
+msgid "Start Wireguard Vpn after a full reboot"
+msgstr "تشغيل WireGuard VPN بعد إعادة تشغيل كاملة"
+
+msgid "Stopping Wireguard interface"
+msgstr "جارٍ إيقاف واجهة WireGuard"
+
+msgid "Stop the currently playing service"
+msgstr "إيقاف الخدمة التي يتم تشغيلها حالياً"
+
+msgid "Stops the service playing (streaming) if it connects to a new server and resumes service."
+msgstr "يوقف الخدمة الجارية (البث) عند الاتصال بسيرفر جديد ثم يستأنفها."
+
+msgid "MTU"
+msgstr "MTU"
+
+msgid "There is not enough space on disk %s!"
+msgstr "المساحة غير كافية على القرص %s!"
+
+msgid "The private key is stored in the configured directory."
+msgstr "يتم تخزين المفتاح الخاص في المجلد المحدد."
+
+msgid "The file %s %s"
+msgstr "الملف %s %s"
+
+msgid "Turquoise"
+msgstr "تركوازي"
+
+msgid "Tiffany"
+msgstr "أزرق تيفاني"
+
+msgid "Test completed, to test again press green button"
+msgstr "اكتمل الاختبار، لإعادة الاختبار اضغط الزر الأخضر"
+
+msgid "Test performed on host: %s"
+msgstr "تم إجراء الاختبار على المضيف: %s"
+
+msgid "Test your internet speed by Madhouse"
+msgstr "اختبر سرعة إنترنتك بواسطة Madhouse"
+
+msgid "Testing download from"
+msgstr "جارٍ اختبار التنزيل من"
+
+msgid "Testing upload speed"
+msgstr "جارٍ اختبار سرعة الرفع"
+
+msgid "The WireGuard package is not installed!"
+msgstr "حزمة WireGuard غير مثبتة!"
+
+msgid "The WireGuard kernel module is not loaded!"
+msgstr "وحدة نواة WireGuard غير محمّلة!"
+
+msgid "The file /etc/wireguard/wg0.conf was not found!"
+msgstr "الملف /etc/wireguard/wg0.conf غير موجود!"
+
+msgid "The ' %s ' host (bypass) is unreachable.\n"
+msgstr "المضيف ' %s ' (المستثنى) غير قابل للوصول.\n"
+
+msgid "The file located in %s is empty."
+msgstr "الملف الموجود في %s فارغ."
+
+msgid "Performing an MTU test helps you configure your network optimally avoiding fragmentation issues and improving performance. This is especially important for VPN connections."
+msgstr "إجراء اختبار MTU يساعدك على ضبط شبكتك بشكل أمثل لتجنب مشاكل التجزئة وتحسين الأداء. وهذا مهم بشكل خاص لاتصالات VPN."
+
+msgid "The private key is incorrect"
+msgstr "المفتاح الخاص غير صحيح"
+
+msgid "The test checks for any leakage of DNS"
+msgstr "يتحقق الاختبار من أي تسرب في DNS"
+
+msgid "The update server is unreachable"
+msgstr "خادم التحديث غير قابل للوصول"
+
+msgid "There appears to be a problem with your account."
+msgstr "يبدو أن هناك مشكلة في حسابك."
+
+msgid "This allows you to bypass wireguard traffic."
+msgstr "يسمح لك هذا بتجاوز حركة WireGuard."
+
+msgid "This allows you to bypass wireguard"
+msgstr "يسمح لك هذا بتجاوز WireGuard"
+
+msgid "This will not affect your network settings."
+msgstr "لن يؤثر هذا على إعدادات شبكتك."
+
+msgid "through"
+msgstr "عبر"
+
+msgid "Total files: %s"
+msgstr "إجمالي الملفات: %s"
+
+msgid "Total servers: %s%s%s"
+msgstr "إجمالي السيرفرات: %s%s%s"
+
+msgid "Try later or"
+msgstr "حاول لاحقاً أو"
+
+msgid "Try restarting yours %s"
+msgstr "حاول إعادة تشغيل %s لديك"
+
+msgid "Unknown error on disk %s!"
+msgstr "خطأ غير معروف على القرص %s!"
+
+msgid "Unexpected error: %s"
+msgstr "خطأ غير متوقع: %s"
+
+msgid ""
+"Unexpected error:\n"
+"%s"
+msgstr ""
+"خطأ غير متوقع:\n"
+"%s"
+
+msgid "Unable to get the ip of the selected server"
+msgstr "تعذر الحصول على عنوان IP للسيرفر المحدد"
+
+msgid "Update plugin"
+msgstr "تحديث البلجن"
+
+msgid "Unable to write to file."
+msgstr "تعذر الكتابة إلى الملف."
+
+msgid "Use your personal files"
+msgstr "استخدام ملفاتك الشخصية"
+
+msgid "VPN Status: OK"
+msgstr "حالة VPN: سليمة"
+
+msgid "Web port"
+msgstr "منفذ الويب"
+
+msgid "Write the port number"
+msgstr "اكتب رقم المنفذ"
+
+msgid "White"
+msgstr "أبيض"
+
+msgid "WARNING: %s is not mounted!"
+msgstr "تحذير: %s غير محمّل!"
+
+msgid "Warning time on screen"
+msgstr "مدة التحذير على الشاشة"
+
+msgid "Warning! VPN KO"
+msgstr "تحذير! VPN معطل"
+
+msgid "WireGuard protocol missing!"
+msgstr "بروتوكول WireGuard مفقود!"
+
+msgid "Wireguard VPN plugin is updated"
+msgstr "تم تحديث بلجن WireGuard VPN"
+
+msgid "Write your subnet."
+msgstr "اكتب شبكتك الفرعية."
+
+msgid "Write your subnet gateway."
+msgstr "اكتب بوابة شبكتك الفرعية."
+
+msgid "Write or load your Private Key."
+msgstr "اكتب أو حمّل مفتاحك الخاص."
+
+msgid "Write the IP that you find in the configuration file generated and downloaded from the website."
+msgstr "اكتب عنوان IP الموجود في ملف الإعداد الذي تم إنشاؤه وتنزيله من الموقع."
+
+msgid "Write the IP you find in the file"
+msgstr "اكتب عنوان IP الموجود في الملف"
+
+msgid "Write your Private Key or edit the file located in"
+msgstr "اكتب مفتاحك الخاص أو عدّل الملف الموجود في"
+
+msgid "Write your Private Key that you find in the configuration file or edit the file located in"
+msgstr "اكتب مفتاحك الخاص الموجود في ملف الإعداد أو عدّل الملف الموجود في"
+
+msgid "Write your Private key"
+msgstr "اكتب مفتاحك الخاص"
+
+msgid "Write your account number"
+msgstr "اكتب رقم حسابك"
+
+msgid "Write your account number generated during subscription."
+msgstr "اكتب رقم حسابك الذي تم إنشاؤه أثناء الاشتراك."
+
+msgid "You use "
+msgstr "أنت تستخدم "
+
+msgid "You want to restore the connection?"
+msgstr "هل تريد استعادة الاتصال؟"
+
+msgid "You want to stop the %s server?"
+msgstr "هل تريد إيقاف سيرفر %s؟"
+
+msgid "You will have the complete list of servers."
+msgstr "ستحصل على القائمة الكاملة للسيرفرات."
+
+msgid "you will have the list of recommended servers, it will take less time to process the list."
+msgstr "ستحصل على قائمة السيرفرات الموصى بها، وسيستغرق معالجة القائمة وقتاً أقل."
+
+msgid "Your account expires today"
+msgstr "ينتهي حسابك اليوم"
+
+msgid "Your account expired"
+msgstr "انتهى حسابك"
+
+msgid "Your account will expire in"
+msgstr "سينتهي حسابك بعد"
+
+msgid "Your private key"
+msgstr "مفتاحك الخاص"
+
+msgid "Your PUBLIC IP: "
+msgstr "عنوان IP العام لديك: "
+
+msgid "Your VPN IP: "
+msgstr "عنوان IP الخاص بـ VPN لديك: "
+
+msgid "%d Second"
+msgid_plural "%d Seconds"
+msgstr[0] "%d ثانية"
+msgstr[1] "%d ثانية"
+
+msgid "%d Minute"
+msgid_plural "%d Minutes"
+msgstr[0] "%d دقيقة"
+msgstr[1] "%d دقيقة"
